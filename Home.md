@@ -12,4 +12,4 @@
 
 
 #### Error during activation `CURL (35)`, ``SSL handshake``
-If you get CURL(35) and SSL handshake errors, use the manual license activation link: https://cognitive.3divi.com/nuitrack/manual_activation/
+If you get `CURL(35)` or `SSL handshake` errors, use the manual license activation link: https://cognitive.3divi.com/nuitrack/manual_activation/
