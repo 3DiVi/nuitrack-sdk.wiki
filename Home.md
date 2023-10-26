@@ -9,6 +9,7 @@
 * [Linux](https://github.com/3DiVi/nuitrack-sdk/wiki/Linux)
 * [Unity](https://github.com/3DiVi/nuitrack-sdk/wiki/Unity)
 * [Unreal Engine](https://github.com/3DiVi/nuitrack-sdk/wiki/Unreal-Engine)
+* [3D Sensor Known Issues](https://github.com/3DiVi/nuitrack-sdk/wiki/3D-Sensor-Known-Issues)
 
 
 #### Error during activation `CURL (35)`, ``SSL handshake``
