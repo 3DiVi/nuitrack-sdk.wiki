@@ -1,4 +1,6 @@
-### If you see "ERROR: Couldn't open device ..." message when trying to use Nuitrack, try to set permissions for USB devices with the following command
+### If you see "ERROR: Couldn't open device ..." message when trying to use Nuitrack
+
+Try to set permissions for USB devices with the following command
   ```
   sudo chmod -R 777 /dev/bus/usb/
   ```
