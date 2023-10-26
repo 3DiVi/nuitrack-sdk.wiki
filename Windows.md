@@ -60,10 +60,6 @@ If you are using display scaling ≥125%, please set the display scaling to 100%
 
 Try to turn off the antivirus on your PC during the installation. Sometimes Nuitrack cannot be installed because of a false alarm from the antivirus.
 
-### Error during activation `CURL (35)`, `SSL handshake`
-
-If you get `CURL(35)` and `SSL handshake` errors, use the manual license activation link: https://cognitive.3divi.com/nuitrack/manual_activation/
-
 ### If the OpenNI 1.5 API doesn't work, register the Nuitrack dynamic module for OpenNI 1.5
 
 * 32-bit: `"C:\Program Files (x86)\OpenNI\Bin\niReg.exe" -r <install-folder>\nuitrack\bin\libnuitrack_ni.dll <install-folder>\nuitrack\data`
