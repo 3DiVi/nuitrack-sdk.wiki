@@ -1,6 +1,3 @@
-
-## Windows
-
 ### If installation freeze on 66%
 
 1. Run `clear_sys_env.bat` as Administrator;
