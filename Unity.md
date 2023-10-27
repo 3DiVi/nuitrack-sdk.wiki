@@ -21,7 +21,3 @@ In Unity, select “Nuitrack SDK/Nuitrack/NuitrackAssembly/nuitrack.net.dll” a
 ### When I run Nuitrack samples, my console log is filled with errors stating that "The type or namespace name `nuitrack' could not be found. Are you missing an assembly reference?".
 
 Please, try to select Nuitrack SDK/Nuitrack/NuitrackAssembly/nuitrack.net.dll (in Unity) and tick "Any Platform" in the “Inspector” tab. This issue may occur in case this value is unticked.
-
-### I'm getting this error when starting the Unity demo scenes: Nuitrack native libraries initialization error: INIT_NUITRACK_NOT_SUPPORTED
-
-This error occurs at start of a Unity project with Nuitrack, however, it does not indicate any particular error. So don’t worry, this is a regular case and everything should work fine.
