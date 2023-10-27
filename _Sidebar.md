@@ -3,4 +3,3 @@
 * [Linux](https://github.com/3DiVi/nuitrack-sdk/wiki/Linux)
 * [3D Sensor Known Issues](https://github.com/3DiVi/nuitrack-sdk/wiki/3D-Sensor-Known-Issues)
 * [Unity](https://github.com/3DiVi/nuitrack-sdk/wiki/Unity)
-* [Unreal Engine](https://github.com/3DiVi/nuitrack-sdk/wiki/Unreal-Engine)
