@@ -11,5 +11,5 @@
 * [3D Sensor Known Issues](https://github.com/3DiVi/nuitrack-sdk/wiki/3D-Sensor-Known-Issues)
 
 
-#### Error during activation `CURL (35)`, ``SSL handshake``
+#### Error during activation
 * If you get `CURL(35)` or `SSL handshake` errors, use the manual license activation link: https://cognitive.3divi.com/nuitrack/manual_activation/
