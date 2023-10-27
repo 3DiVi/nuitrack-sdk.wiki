@@ -1,5 +1,3 @@
-## Unity 
-
 ### If you are using our NuitrackSDK.unitypackage and there are any problems
 Run the `AllModulesScene` scene and follow the on-screen instructions. Also read the [Readme](https://github.com/3DiVi/nuitrack-sdk/tree/master/Unity3D) for more details
 
